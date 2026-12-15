@@ -1,0 +1,23 @@
+{
+ "HAI 21.03": {
+  "ep_1s": 50,
+  "ep_10s": 50,
+  "min_dur_s": 17,
+  "median_dur_s": 162.5,
+  "short_lt_60s": 3
+ },
+ "HAI 22.04": {
+  "ep_1s": 58,
+  "ep_10s": 58,
+  "min_dur_s": 39,
+  "median_dur_s": 148.0,
+  "short_lt_60s": 6
+ },
+ "SWaT": {
+  "ep_1s": 34,
+  "ep_10s": 34,
+  "min_dur_s": 101,
+  "median_dur_s": 466.0,
+  "short_lt_60s": 0
+ }
+}
